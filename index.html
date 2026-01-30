@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Angel Contreras | Perfil Profesional</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #2563eb;
+            --text-dark: #0f172a;
+            --text-light: #64748b;
+            --bg-page: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-dark);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .skill-bar-bg {
+            background: #f1f5f9;
+        }
+
+        .skill-bar-fill {
+            background: var(--primary);
+            transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .sidebar-item {
+            transition: all 0.2s ease;
+        }
+
+        .sidebar-item:hover {
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row min-h-screen">
+        
+        <!-- Sidebar / Header Left -->
+        <aside class="md:w-1/3 bg-slate-50 border-r border-slate-100 p-8 md:p-12 flex flex-col justify-between">
+            <div class="fade-in">
+                <div class="mb-12">
+                    <h1 class="text-4xl font-extrabold tracking-tight leading-tight text-slate-900 uppercase">
+                        Angel Adrian <br> Contreras Garcia
+                    </h1>
+                    <div class="h-1.5 w-16 bg-blue-600 mt-4"></div>
+                    <p class="text-blue-600 font-bold uppercase tracking-wider text-xs mt-6">
+                        Desarrollador de Software
+                    </p>
+                </div>
+
+                <div class="space-y-6 text-sm">
+                    <div class="sidebar-item flex items-center gap-4 text-slate-600">
+                        <div class="p-2 bg-white rounded-lg shadow-sm">
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                        </div>
+                        <span>Caracas, Venezuela</span>
+                    </div>
+                    <a href="mailto:angel2022567@gmail.com" class="sidebar-item flex items-center gap-4 text-slate-600">
+                        <div class="p-2 bg-white rounded-lg shadow-sm">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                        </div>
+                        <span>angel2022567@gmail.com</span>
+                    </a>
+                    <a href="tel:+584241701053" class="sidebar-item flex items-center gap-4 text-slate-600">
+                        <div class="p-2 bg-white rounded-lg shadow-sm">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                        </div>
+                        <span>+58 424 170 10 53</span>
+                    </a>
+                    <div class="sidebar-item flex items-center gap-4 text-slate-600">
+                        <div class="p-2 bg-white rounded-lg shadow-sm">
+                            <i data-lucide="globe" class="w-4 h-4"></i>
+                        </div>
+                        <span>LinkedIn / Portfolio</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-20 fade-in" style="animation-delay: 0.6s">
+                <a href="CV_Angel_Contreras.pdf" download="CV_Angel_Contreras.pdf" class="w-full group flex items-center justify-center gap-2 bg-slate-900 text-white py-4 px-6 rounded-xl hover:bg-blue-600 transition-all font-semibold text-sm cursor-pointer">
+                    <i data-lucide="download" class="w-4 h-4 group-hover:-translate-y-1 transition-transform"></i>
+                    Descargar Curriculum
+                </a>
+                <p class="text-[10px] text-slate-400 mt-6 text-center font-medium uppercase tracking-widest">
+                    Versión Digital 2024
+                </p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="md:w-2/3 p-8 md:p-16 space-y-16">
+            
+            <!-- Resumen -->
+            <section class="fade-in" style="animation-delay: 0.2s">
+                <h2 class="text-xs font-black text-slate-400 uppercase tracking-[0.3em] mb-6">Sobre mí</h2>
+                <p class="text-lg text-slate-600 leading-relaxed">
+                    Estudiante de Ingeniería y T.S.U. en Informática con sólida base en <span class="text-slate-900 font-semibold underline decoration-blue-500/30 decoration-4">desarrollo web y documentación técnica</span>. Cuento con experiencia práctica en la creación de interfaces dinámicas; actualmente desarrollo soluciones digitales para la <span class="text-slate-900 font-medium">Dirección de Informática del MPPE</span>, orientadas a mejorar la eficiencia visual y reimpulsar el impacto tecnológico de la institución.
+                </p>
+            </section>
+
+            <!-- Niveles de Dominio -->
+            <section class="fade-in" style="animation-delay: 0.4s">
+                <h2 class="text-xs font-black text-slate-400 uppercase tracking-[0.3em] mb-8">Niveles de Dominio</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
+                    
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-end">
+                            <span class="text-sm font-bold text-slate-800">Desarrollo web (HTML, CSS, JS, Bootstrap, SQL)</span>
+                            <span class="text-xs font-black text-blue-600">80%</span>
+                        </div>
+                        <div class="h-2 w-full skill-bar-bg rounded-full overflow-hidden border border-slate-100">
+                            <div class="h-full skill-bar-fill rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-end">
+                            <span class="text-sm font-bold text-slate-800">Redes básico</span>
+                            <span class="text-xs font-black text-blue-600">75%</span>
+                        </div>
+                        <div class="h-2 w-full skill-bar-bg rounded-full overflow-hidden border border-slate-100">
+                            <div class="h-full skill-bar-fill rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-end">
+                            <span class="text-sm font-bold text-slate-800">Documentación técnica y bitácoras</span>
+                            <span class="text-xs font-black text-blue-600">80%</span>
+                        </div>
+                        <div class="h-2 w-full skill-bar-bg rounded-full overflow-hidden border border-slate-100">
+                            <div class="h-full skill-bar-fill rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-end">
+                            <span class="text-sm font-bold text-slate-800">Python básico</span>
+                            <span class="text-xs font-black text-blue-600">72%</span>
+                        </div>
+                        <div class="h-2 w-full skill-bar-bg rounded-full overflow-hidden border border-slate-100">
+                            <div class="h-full skill-bar-fill rounded-full" style="width: 72%"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-end">
+                            <span class="text-sm font-bold text-slate-800">Diseño centrado en el usuario</span>
+                            <span class="text-xs font-black text-blue-600">78%</span>
+                        </div>
+                        <div class="h-2 w-full skill-bar-bg rounded-full overflow-hidden border border-slate-100">
+                            <div class="h-full skill-bar-fill rounded-full" style="width: 78%"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-end">
+                            <span class="text-sm font-bold text-slate-800">Teoría del color</span>
+                            <span class="text-xs font-black text-blue-600">75%</span>
+                        </div>
+                        <div class="h-2 w-full skill-bar-bg rounded-full overflow-hidden border border-slate-100">
+                            <div class="h-full skill-bar-fill rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Habilidades Clave -->
+            <section class="fade-in" style="animation-delay: 0.5s">
+                <h2 class="text-xs font-black text-slate-400 uppercase tracking-[0.3em] mb-8">Habilidades Clave</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+                        <h3 class="text-sm font-bold text-slate-900 mb-4 flex items-center gap-2">
+                            <i data-lucide="users" class="w-4 h-4 text-blue-600"></i>
+                            Interpersonales
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-xs font-medium text-slate-600">Pro activo</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-xs font-medium text-slate-600">Capacidad de trabajo en equipo</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-xs font-medium text-slate-600">Mente abierta</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+                        <h3 class="text-sm font-bold text-slate-900 mb-4 flex items-center gap-2">
+                            <i data-lucide="zap" class="w-4 h-4 text-blue-600"></i>
+                            Profesionales
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-xs font-medium text-slate-600">Resolución de problemas</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-xs font-medium text-slate-600">Capacidad de adaptación</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-xs font-medium text-slate-600">Adaptabilidad y mejora continua</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-xs font-medium text-slate-600">Comunicación profesional y técnica</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Educación -->
+            <section class="fade-in" style="animation-delay: 0.6s">
+                <h2 class="text-xs font-black text-slate-400 uppercase tracking-[0.3em] mb-8">Formación Académica</h2>
+                <div class="relative pl-8 border-l-2 border-slate-100 space-y-12">
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-1 bg-white border-2 border-blue-600 w-4 h-4 rounded-full"></div>
+                        <h3 class="font-extrabold text-slate-900">UNEXCA</h3>
+                        <p class="text-blue-600 text-xs font-bold mt-1">T.S.U en Informática / Estudiante de Ingeniería</p>
+                        <p class="text-sm text-slate-500 mt-3 leading-relaxed">
+                            Formación integral con enfoque en arquitectura de sistemas, gestión de bases de datos relacionales y optimización de procesos lógicos.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contacto Rápido -->
+            <section class="fade-in pt-8" style="animation-delay: 0.7s">
+                <div class="bg-blue-600 rounded-3xl p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div>
+                        <h2 class="text-xl font-bold">¿Listo para iniciar un proyecto?</h2>
+                        <p class="text-blue-100 text-sm mt-1">Escríbeme directamente por WhatsApp</p>
+                    </div>
+                    <a href="https://wa.me/584241701053" target="_blank" class="bg-white text-blue-600 px-8 py-3 rounded-xl font-bold text-sm hover:bg-slate-100 transition-colors flex items-center gap-2">
+                        Enviar mensaje
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Scripts de Funcionalidad -->
+    <script>
+        // Inicializar iconos
+        lucide.createIcons();
+    </script>
+</body>
+</html>
